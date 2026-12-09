@@ -1,0 +1,6 @@
+@LearnEFCore_HostAddress = http://localhost:5145
+
+GET {{LearnEFCore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
